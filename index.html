@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meme Generator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body style="color: white;"> 
+    <h1>Meme Generator</h1>
+
+    <div class="input-group">
+        <label for="image-url">Image URL:</label>
+        <input type="text" id="image-url" placeholder="Enter image URL" class="long-rounded">
+    </div>
+
+    <div class="input-group">
+        <label for="top-text">Top Text:</label>
+        <input type="text" id="top-text" placeholder="Enter top text" class="long-rounded">
+    </div>
+
+    <div class="input-group">
+        <label for="bottom-text">Bottom Text:</label>
+        <input type="text" id="bottom-text" placeholder="Enter bottom text" class="long-rounded">
+    </div>
+
+    <button id="generate-btn">Generate Meme</button>
+
+    <div class="meme-display"> <div class="meme-container">
+            <img id="meme-image" src="#" alt="Meme Image" class="meme-image">
+            <div id="top-meme-text" class="meme-text top-text"></div>
+            <div id="bottom-meme-text" class="meme-text bottom-text"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
